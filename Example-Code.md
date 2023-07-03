@@ -5,14 +5,14 @@ Below you'll find a complete table of contents with links to standalone code sam
 
 Unless otherwise noted in a comment at the top of the code sample, the samples are run with TypeScript's `strict` setting. These were produced and checked using [literate-ts][] and TypeScript 3.7.0-beta. You may want to copy/paste them into the [TypeScript playground][play].
 
-- **Chapter 1: Getting to Know TypeScript**
+- ### **Chapter 1: Getting to Know TypeScript**
   - [:memo: Item 1][Item 1]: Understand the Relationship Between TypeScript and JavaScript
   - [:memo: Item 2][Item 2]: Know Which TypeScript Options You’re Using
   - [:memo: Item 3][Item 3]: Understand That Code Generation Is Independent of Types
   - [:memo: Item 4][Item 4]: Get Comfortable with Structural Typing
   - [:memo: Item 5][Item 5]: Limit Use of the any Type
 
-- **Chapter 2: TypeScript’s Type System**
+- ### **Chapter 2: TypeScript’s Type System**
   - [:memo: Item 6][Item 6]: Use Your Editor to Interrogate and Explore the Type System
   - [:memo: Item 7][Item 7]: Think of Types as Sets of Values
   - [:memo: Item 8][Item 8]: Know How to Tell Whether a Symbol Is in the Type Space or Value Space
@@ -27,7 +27,7 @@ Unless otherwise noted in a comment at the top of the code sample, the samples a
   - [:memo: Item 17][Item 17]: Use readonly to Avoid Errors Associated with Mutation
   - [:memo: Item 18][Item 18]: Use Mapped Types to Keep Values in Sync
 
-- **Chapter 3: Type Inference**
+- ### **Chapter 3: Type Inference**
   - [:memo: Item 19][Item 19]: Avoid Cluttering Your Code with Inferable Types
   - [:memo: Item 20][Item 20]: Use Different Variables for Different Types
   - [:memo: Item 21][Item 21]: Understand Type Widening
@@ -38,7 +38,7 @@ Unless otherwise noted in a comment at the top of the code sample, the samples a
   - [:memo: Item 26][Item 26]: Understand How Context Is Used in Type Inference
   - [:memo: Item 27][Item 27]: Use Functional Constructs and Libraries to Help Types Flow
 
-- **Chapter 4: Type Design**
+- ### **Chapter 4: Type Design**
   - [:memo: Item 28][Item 28]: Prefer Types That Always Represent Valid States
   - [:memo: Item 29][Item 29]: Be Liberal in What You Accept and Strict in What You Produce
   - [:memo: Item 30][Item 30]: Don’t Repeat Type Information in Documentation
@@ -50,7 +50,7 @@ Unless otherwise noted in a comment at the top of the code sample, the samples a
   - [:memo: Item 36][Item 36]: Name Types Using the Language of Your Problem Domain
   - [:memo: Item 37][Item 37]: Consider “Brands” for Nominal Typing
 
-- **Chapter 5: Working with any**
+- ### **Chapter 5: Working with any**
   - [:memo: Item 38][Item 38]: Use the Narrowest Possible Scope for any Types
   - [:memo: Item 39][Item 39]: Prefer More Precise Variants of any to Plain any
   - [:memo: Item 40][Item 40]: Hide Unsafe Type Assertions in Well-Typed Functions
@@ -59,7 +59,7 @@ Unless otherwise noted in a comment at the top of the code sample, the samples a
   - [:memo: Item 43][Item 43]: Prefer Type-Safe Approaches to Monkey Patching
   - [:memo: Item 44][Item 44]: Track Your Type Coverage to Prevent Regressions in Type Safety
 
-- **Chapter 6: Types Declarations and @types**
+- ### **Chapter 6: Types Declarations and @types**
   - :memo: Item 45: Put TypeScript and @types in devDependencies
   - :memo: Item 46: Understand the Three Versions Involved in Type Declarations
   - [:memo: Item 47][Item 47]: Export All Types That Appear in Public APIs
@@ -69,14 +69,14 @@ Unless otherwise noted in a comment at the top of the code sample, the samples a
   - [:memo: Item 51][Item 51]: Mirror Types to Sever Dependencies
   - [:memo: Item 52][Item 52]: Be Aware of the Pitfalls of Testing Types
 
-- **Chapter 7: Writing and Running Your Code**
+- ### **Chapter 7: Writing and Running Your Code**
   - [:memo: Item 53][Item 53]: Prefer ECMAScript Features to TypeScript Features
   - [:memo: Item 54][Item 54]: Know How to Iterate Over Objects
   - [:memo: Item 55][Item 55]: Understand the DOM hierarchy
   - [:memo: Item 56][Item 56]: Don’t Rely on Private to Hide Information
   - [:memo: Item 57][Item 57]: Use Source Maps to Debug TypeScript
 
-- **Chapter 8. Migrating to TypeScript**
+- ### **Chapter 8. Migrating to TypeScript**
   - [:memo: Item 58][Item 58]: Write Modern JavaScript
   - [:memo: Item 59][Item 59]: Use @ts-check and JSDoc to Experiment with TypeScript
   - :memo: Item 60: Use allowJs to Mix TypeScript and JavaScript
