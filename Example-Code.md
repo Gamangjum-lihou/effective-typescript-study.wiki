@@ -28,36 +28,36 @@ Unless otherwise noted in a comment at the top of the code sample, the samples a
   - #### [:memo: Item 18][Item 18]: Use Mapped Types to Keep Values in Sync
 
 - ### **Chapter 3: Type Inference**
-  - #### [:memo: Item 19][Item 19]: Avoid Cluttering Your Code with Inferable Types
-  - #### [:memo: Item 20][Item 20]: Use Different Variables for Different Types
-  - #### [:memo: Item 21][Item 21]: Understand Type Widening
-  - #### [:memo: Item 22][Item 22]: Understand Type Narrowing
-  - #### [:memo: Item 23][Item 23]: Create Objects All at Once
-  - #### [:memo: Item 24][Item 24]: Be Consistent in Your Use of Aliases
-  - #### [:memo: Item 25][Item 25]: Use async Functions Instead of Callbacks for Asynchronous Code
-  - #### [:memo: Item 26][Item 26]: Understand How Context Is Used in Type Inference
-  - #### [:memo: Item 27][Item 27]: Use Functional Constructs and Libraries to Help Types Flow
+  -  [:memo: Item 19][Item 19]: Avoid Cluttering Your Code with Inferable Types
+  -  [:memo: Item 20][Item 20]: Use Different Variables for Different Types
+  -  [:memo: Item 21][Item 21]: Understand Type Widening
+  -  [:memo: Item 22][Item 22]: Understand Type Narrowing
+  -  [:memo: Item 23][Item 23]: Create Objects All at Once
+  -  [:memo: Item 24][Item 24]: Be Consistent in Your Use of Aliases
+  -  [:memo: Item 25][Item 25]: Use async Functions Instead of Callbacks for Asynchronous Code
+  -  [:memo: Item 26][Item 26]: Understand How Context Is Used in Type Inference
+  -  [:memo: Item 27][Item 27]: Use Functional Constructs and Libraries to Help Types Flow
 
 - ### **Chapter 4: Type Design**
-  - #### [:memo: Item 28][Item 28]: Prefer Types That Always Represent Valid States
-  - #### [:memo: Item 29][Item 29]: Be Liberal in What You Accept and Strict in What You Produce
-  - #### [:memo: Item 30][Item 30]: Don’t Repeat Type Information in Documentation
-  - #### [:memo: Item 31][Item 31]: Push Null Values to the Perimeter of Your Types
-  - #### [:memo: Item 32][Item 32]: Prefer Unions of Interfaces to Interfaces of Unions
-  - #### [:memo: Item 33][Item 33]: Prefer More Precise Alternatives to String Types
-  - #### [:memo: Item 34][Item 34]: Prefer Incomplete Types to Inaccurate Types
-  - #### [:memo: Item 35][Item 35]: Generate Types from APIs and Specs, Not Data
-  - #### [:memo: Item 36][Item 36]: Name Types Using the Language of Your Problem Domain
-  - #### [:memo: Item 37][Item 37]: Consider “Brands” for Nominal Typing
+  -  [:memo: Item 28][Item 28]: Prefer Types That Always Represent Valid States
+  -  [:memo: Item 29][Item 29]: Be Liberal in What You Accept and Strict in What You Produce
+  - [:memo: Item 30][Item 30]: Don’t Repeat Type Information in Documentation
+  -  [:memo: Item 31][Item 31]: Push Null Values to the Perimeter of Your Types
+  -  [:memo: Item 32][Item 32]: Prefer Unions of Interfaces to Interfaces of Unions
+  -  [:memo: Item 33][Item 33]: Prefer More Precise Alternatives to String Types
+  -  [:memo: Item 34][Item 34]: Prefer Incomplete Types to Inaccurate Types
+  -  [:memo: Item 35][Item 35]: Generate Types from APIs and Specs, Not Data
+  -  [:memo: Item 36][Item 36]: Name Types Using the Language of Your Problem Domain
+  -  [:memo: Item 37][Item 37]: Consider “Brands” for Nominal Typing
 
 - ### **Chapter 5: Working with any**
-  - #### [:memo: Item 38][Item 38]: Use the Narrowest Possible Scope for any Types
-  - #### [:memo: Item 39][Item 39]: Prefer More Precise Variants of any to Plain any
-  - #### [:memo: Item 40][Item 40]: Hide Unsafe Type Assertions in Well-Typed Functions
-  - #### [:memo: Item 41][Item 41]: Understand Evolving any
-  - #### [:memo: Item 42][Item 42]: Use unknown Instead of any for Values with an Unknown Type
-  - #### [:memo: Item 43][Item 43]: Prefer Type-Safe Approaches to Monkey Patching
-  - #### [:memo: Item 44][Item 44]: Track Your Type Coverage to Prevent Regressions in Type Safety
+  -  [:memo: Item 38][Item 38]: Use the Narrowest Possible Scope for any Types
+  -  [:memo: Item 39][Item 39]: Prefer More Precise Variants of any to Plain any
+  -  [:memo: Item 40][Item 40]: Hide Unsafe Type Assertions in Well-Typed Functions
+  -  [:memo: Item 41][Item 41]: Understand Evolving any
+  -  [:memo: Item 42][Item 42]: Use unknown Instead of any for Values with an Unknown Type
+  - [:memo: Item 43][Item 43]: Prefer Type-Safe Approaches to Monkey Patching
+  - [:memo: Item 44][Item 44]: Track Your Type Coverage to Prevent Regressions in Type Safety
 
 - ### **Chapter 6: Types Declarations and @types**
   - :memo: Item 45: Put TypeScript and @types in devDependencies
