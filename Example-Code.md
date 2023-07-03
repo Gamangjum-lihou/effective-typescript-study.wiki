@@ -6,26 +6,26 @@ Below you'll find a complete table of contents with links to standalone code sam
 Unless otherwise noted in a comment at the top of the code sample, the samples are run with TypeScript's `strict` setting. These were produced and checked using [literate-ts][] and TypeScript 3.7.0-beta. You may want to copy/paste them into the [TypeScript playground][play].
 
 - ### **Chapter 1: Getting to Know TypeScript**
-  - #### [:memo: Item 1][Item 1]: Understand the Relationship Between TypeScript and JavaScript
-  - #### [:memo: Item 2][Item 2]: Know Which TypeScript Options You’re Using
-  - #### [:memo: Item 3][Item 3]: Understand That Code Generation Is Independent of Types
-  - #### [:memo: Item 4][Item 4]: Get Comfortable with Structural Typing
-  - #### [:memo: Item 5][Item 5]: Limit Use of the any Type
+  -  [:memo: Item 1][Item 1]: Understand the Relationship Between TypeScript and JavaScript
+  -  [:memo: Item 2][Item 2]: Know Which TypeScript Options You’re Using
+  -  [:memo: Item 3][Item 3]: Understand That Code Generation Is Independent of Types
+  -  [:memo: Item 4][Item 4]: Get Comfortable with Structural Typing
+  -  [:memo: Item 5][Item 5]: Limit Use of the any Type
 
 - ### **Chapter 2: TypeScript’s Type System**
-  - #### [:memo: Item 6][Item 6]: Use Your Editor to Interrogate and Explore the Type System
-  - #### [:memo: Item 7][Item 7]: Think of Types as Sets of Values
-  - #### [:memo: Item 8][Item 8]: Know How to Tell Whether a Symbol Is in the Type Space or Value Space
-  - #### [:memo: Item 9][Item 9]: Prefer Type Declarations to Type Assertions
-  - #### [:memo: Item 10][Item 10]: Avoid Object Wrapper Types (String, Number, Boolean, Symbol, BigInt)
-  - #### [:memo: Item 11][Item 11]: Recognize the Limits of Excess Property Checking
-  - #### [:memo: Item 12][Item 12]: Apply Types to Entire Function Expressions When Possible
-  - #### [:memo: Item 13][Item 13]: Know the Differences Between type and interface
-  - #### [:memo: Item 14][Item 14]: Use Type Operations and Generics to Avoid Repeating Yourself
-  - #### [:memo: Item 15][Item 15]: Use Index Signatures for Dynamic Data
-  - #### [:memo: Item 16][Item 16]: Prefer Arrays, Tuples, and ArrayLike to number Index Signatures
-  - #### [:memo: Item 17][Item 17]: Use readonly to Avoid Errors Associated with Mutation
-  - #### [:memo: Item 18][Item 18]: Use Mapped Types to Keep Values in Sync
+  -  [:memo: Item 6][Item 6]: Use Your Editor to Interrogate and Explore the Type System
+  -  [:memo: Item 7][Item 7]: Think of Types as Sets of Values
+  -  [:memo: Item 8][Item 8]: Know How to Tell Whether a Symbol Is in the Type Space or Value Space
+  -  [:memo: Item 9][Item 9]: Prefer Type Declarations to Type Assertions
+  -  [:memo: Item 10][Item 10]: Avoid Object Wrapper Types (String, Number, Boolean, Symbol, BigInt)
+  -  [:memo: Item 11][Item 11]: Recognize the Limits of Excess Property Checking
+  -  [:memo: Item 12][Item 12]: Apply Types to Entire Function Expressions When Possible
+  -  [:memo: Item 13][Item 13]: Know the Differences Between type and interface
+  -  [:memo: Item 14][Item 14]: Use Type Operations and Generics to Avoid Repeating Yourself
+  -  [:memo: Item 15][Item 15]: Use Index Signatures for Dynamic Data
+  -  [:memo: Item 16][Item 16]: Prefer Arrays, Tuples, and ArrayLike to number Index Signatures
+  -  [:memo: Item 17][Item 17]: Use readonly to Avoid Errors Associated with Mutation
+  -  [:memo: Item 18][Item 18]: Use Mapped Types to Keep Values in Sync
 
 - ### **Chapter 3: Type Inference**
   -  [:memo: Item 19][Item 19]: Avoid Cluttering Your Code with Inferable Types
